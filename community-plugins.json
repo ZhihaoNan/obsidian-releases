@@ -35747,5 +35747,12 @@
     "author": "tahayigitmelek",
     "description": "Track note status, priority, and level metadata from a configurable vault dashboard. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tahayigitmelek/status-pilot"
+  },
+  {
+    "id": "open-in-new-tab-and-preserve-tabs",
+    "name": "Open in New Tab and Preserve Tabs",
+    "author": "Zhihao Nan",
+    "description": "Open files in new tabs and preserve existing file tabs.",
+    "repo": "ZhihaoNan/open-in-new-tab-and-preserve-tabs"
   }
 ]
